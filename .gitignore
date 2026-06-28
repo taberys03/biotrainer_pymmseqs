@@ -71,3 +71,14 @@ runs/
 
 # large files
 *.h5
+
+#sophie's files 
+uniref50.fasta
+subsampled_ds.fasta
+tmp_mmseqs/
+out_cluster*
+out_linclust*
+cluster_output_all_seqs.fasta
+cluster_output_cluster.tsv
+cluster_output_rep_seq.fasta
+first_test.fasta
