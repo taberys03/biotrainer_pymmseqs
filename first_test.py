@@ -7,7 +7,7 @@ from biotrainer.input_files.fasta import read_FASTA
 SERVER_URL = "http://127.0.0.1:9540"
 EMBED_ENDPOINT = "/api/v1/embeddings_service/embed" 
 STATUS_ENDPOINT = "/api/v1/biocentral_service/task_status" 
-FASTA_PATH = Path("first_test.fasta")
+FASTA_PATH = Path("subsampled_ds.fasta")
 
 def run_embedding_task():
     print(f"Initializing test task against server: {SERVER_URL}")
@@ -25,7 +25,7 @@ def run_embedding_task():
     
     payload = {
         "sequence_data": sequence_dict,
-        "embedder_name": "esm2_t12_35M_UR50D"
+        "embedder_name": "facebook/esm2_t12_35M_UR50D"
     }
 
     submit_url = f"{SERVER_URL.rstrip('/')}/{EMBED_ENDPOINT.lstrip('/')}"
